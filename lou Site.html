@@ -1,0 +1,2097 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Joseph Louuba - Professional Data Scientist & IT Technician. Expert in Data Analysis, IT Infrastructure, and Technology Solutions." />
+    <title>Joseph Louuba · Data Scientist & IT Professional</title>
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <style>
+        /* ============================================================
+           ROOT VARIABLES - Premium Professional Theme
+           ============================================================ */
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --primary-light: #60a5fa;
+            --primary-glow: rgba(37, 99, 235, 0.15);
+            --secondary: #0f172a;
+            --bg-dark: #0a0e1a;
+            --bg-card: #111827;
+            --bg-card-hover: #1a2332;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --border-subtle: rgba(37, 99, 235, 0.08);
+            --border-active: rgba(37, 99, 235, 0.2);
+            --shadow-card: 0 8px 40px rgba(0, 0, 0, 0.4);
+            --shadow-glow: 0 0 60px rgba(37, 99, 235, 0.05);
+            --radius: 20px;
+            --radius-sm: 12px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* ============================================================
+           RESET & BASE
+           ============================================================ */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-dark);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--bg-dark);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary);
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--primary-light);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        /* ============================================================
+           UTILITY CLASSES
+           ============================================================ */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .section-padding {
+            padding: 6rem 0;
+        }
+
+        .section-header {
+            margin-bottom: 3.5rem;
+        }
+
+        .section-header .label {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-size: 0.7rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--primary);
+            background: rgba(37, 99, 235, 0.08);
+            padding: 0.3rem 1.2rem;
+            border-radius: 40px;
+            border: 1px solid rgba(37, 99, 235, 0.1);
+            margin-bottom: 0.8rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+        }
+
+        .section-header h2 .highlight {
+            color: var(--primary);
+        }
+
+        .section-header p {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin-top: 0.5rem;
+        }
+
+        .blue-line {
+            display: inline-block;
+            width: 50px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary), var(--primary-light));
+            border-radius: 4px;
+            margin-top: 0.5rem;
+        }
+
+        /* ============================================================
+           BUTTONS
+           ============================================================ */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.7rem;
+            padding: 0.8rem 2.4rem;
+            border-radius: 60px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            border: 2px solid transparent;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            border-color: var(--primary);
+            box-shadow: 0 4px 24px rgba(37, 99, 235, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 40px rgba(37, 99, 235, 0.4);
+            background: linear-gradient(135deg, var(--primary-light), var(--primary));
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--text-primary);
+            border-color: rgba(37, 99, 235, 0.3);
+        }
+
+        .btn-outline:hover {
+            background: rgba(37, 99, 235, 0.06);
+            border-color: var(--primary);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(37, 99, 235, 0.05);
+        }
+
+        .btn-outline i {
+            color: var(--primary);
+        }
+
+        .btn-sm {
+            padding: 0.5rem 1.4rem;
+            font-size: 0.85rem;
+        }
+
+        /* ============================================================
+           NAVIGATION
+           ============================================================ */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 0.8rem 2rem;
+            background: rgba(10, 14, 26, 0.92);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            border-bottom: 1px solid rgba(37, 99, 235, 0.06);
+            transition: var(--transition);
+        }
+
+        .navbar .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-brand {
+            font-weight: 800;
+            font-size: 1.3rem;
+            letter-spacing: -0.02em;
+            color: var(--text-primary);
+        }
+
+        .nav-brand span {
+            color: var(--primary);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem 1.8rem;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            padding: 0.4rem 0;
+            border-bottom: 2px solid transparent;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .nav-links a i {
+            font-size: 0.8rem;
+            color: var(--primary);
+            opacity: 0.4;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--text-primary);
+            border-bottom-color: var(--primary);
+        }
+
+        .nav-links a:hover i,
+        .nav-links a.active i {
+            opacity: 1;
+        }
+
+        .nav-cta {
+            display: none;
+        }
+
+        /* Mobile Menu Toggle */
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.4rem;
+        }
+
+        .menu-toggle span {
+            display: block;
+            width: 28px;
+            height: 2px;
+            background: var(--text-primary);
+            border-radius: 4px;
+            transition: var(--transition);
+        }
+
+        .menu-toggle.open span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+        .menu-toggle.open span:nth-child(2) {
+            opacity: 0;
+        }
+        .menu-toggle.open span:nth-child(3) {
+            transform: rotate(-45deg) translate(5px, -5px);
+        }
+
+        /* ============================================================
+           HERO SECTION
+           ============================================================ */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 8rem 0 4rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -30%;
+            right: -10%;
+            width: 50%;
+            height: 80%;
+            background: radial-gradient(ellipse, rgba(37, 99, 235, 0.04) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--primary-light);
+            background: rgba(37, 99, 235, 0.06);
+            padding: 0.3rem 1.2rem;
+            border-radius: 40px;
+            border: 1px solid rgba(37, 99, 235, 0.08);
+            margin-bottom: 1.2rem;
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            font-weight: 900;
+            letter-spacing: -0.03em;
+            line-height: 1.05;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero-content h1 .highlight {
+            color: var(--primary);
+        }
+
+        .hero-content .title-role {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            flex-wrap: wrap;
+            margin-bottom: 1.2rem;
+        }
+
+        .hero-content .title-role .dot {
+            color: var(--primary);
+            opacity: 0.4;
+        }
+
+        .hero-content .title-role .tag {
+            background: rgba(37, 99, 235, 0.06);
+            padding: 0.1rem 1rem;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            color: var(--primary-light);
+            border: 1px solid rgba(37, 99, 235, 0.06);
+        }
+
+        .hero-content .bio {
+            color: var(--text-secondary);
+            font-size: 1.05rem;
+            max-width: 520px;
+            margin: 1.2rem 0 2rem;
+            line-height: 1.8;
+        }
+
+        .hero-content .bio i {
+            color: var(--primary);
+            opacity: 0.6;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-top: 2.5rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.03);
+        }
+
+        .hero-stats .stat {
+            text-align: left;
+        }
+
+        .hero-stats .stat .number {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .hero-stats .stat .label {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            font-weight: 400;
+            display: block;
+        }
+
+        /* Hero Photo - IMPROVED */
+        .hero-visual {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-photo-wrapper {
+            position: relative;
+            width: 340px;
+            height: 340px;
+            flex-shrink: 0;
+        }
+
+        .hero-photo-wrapper::before {
+            content: '';
+            position: absolute;
+            inset: -8px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light), var(--primary));
+            opacity: 0.2;
+            animation: spinGlow 6s linear infinite;
+        }
+
+        @keyframes spinGlow {
+            0% { transform: rotate(0deg) scale(1); opacity: 0.2; }
+            50% { opacity: 0.5; }
+            100% { transform: rotate(360deg) scale(1); opacity: 0.2; }
+        }
+
+        .hero-photo {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: center top;
+            border: 3px solid var(--primary);
+            box-shadow: 0 0 60px rgba(37, 99, 235, 0.15), inset 0 0 60px rgba(37, 99, 235, 0.02);
+            position: relative;
+            z-index: 1;
+            transition: var(--transition);
+            background: var(--bg-card);
+        }
+
+        .hero-photo:hover {
+            transform: scale(1.03);
+            box-shadow: 0 0 80px rgba(37, 99, 235, 0.25);
+            border-color: var(--primary-light);
+        }
+
+        .hero-photo-wrapper::after {
+            content: '';
+            position: absolute;
+            inset: -12px;
+            border-radius: 50%;
+            border: 1px solid rgba(37, 99, 235, 0.1);
+            animation: pulseRing 3s ease-in-out infinite;
+            z-index: 0;
+        }
+
+        @keyframes pulseRing {
+            0%, 100% { transform: scale(1); opacity: 0.4; }
+            50% { transform: scale(1.08); opacity: 0; }
+        }
+
+        .floating-badge {
+            position: absolute;
+            background: var(--bg-card);
+            border: 1px solid rgba(37, 99, 235, 0.06);
+            border-radius: var(--radius-sm);
+            padding: 0.6rem 1.2rem;
+            backdrop-filter: blur(12px);
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-size: 0.8rem;
+            font-weight: 500;
+            box-shadow: var(--shadow-card);
+            animation: float 4s ease-in-out infinite;
+            z-index: 2;
+            white-space: nowrap;
+        }
+
+        .floating-badge i {
+            color: var(--primary);
+            font-size: 1rem;
+        }
+
+        .floating-badge:nth-child(2) {
+            top: 5%;
+            right: -15%;
+            animation-delay: 1s;
+        }
+
+        .floating-badge:nth-child(3) {
+            bottom: 10%;
+            left: -15%;
+            animation-delay: 2s;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* ============================================================
+           ABOUT SECTION
+           ============================================================ */
+        .about {
+            background: var(--bg-card);
+            border-top: 1px solid rgba(37, 99, 235, 0.04);
+            border-bottom: 1px solid rgba(37, 99, 235, 0.04);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3.5rem;
+            align-items: start;
+        }
+
+        .about-text p {
+            background: rgba(255, 255, 255, 0.01);
+            border-left: 3px solid var(--primary);
+            padding: 1rem 1.6rem;
+            border-radius: var(--radius-sm);
+            margin-bottom: 1rem;
+            color: var(--text-secondary);
+            transition: var(--transition);
+        }
+
+        .about-text p:hover {
+            background: rgba(37, 99, 235, 0.02);
+            transform: translateX(4px);
+        }
+
+        .about-text p i {
+            color: var(--primary);
+            margin-right: 0.8rem;
+            width: 1.4rem;
+        }
+
+        .about-text p strong {
+            color: var(--text-primary);
+        }
+
+        .about-card {
+            background: rgba(255, 255, 255, 0.01);
+            border: 1px solid rgba(37, 99, 235, 0.04);
+            padding: 2rem 2.2rem;
+            border-radius: var(--radius);
+            transition: var(--transition);
+        }
+
+        .about-card:hover {
+            border-color: rgba(37, 99, 235, 0.1);
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-card);
+        }
+
+        .about-card h3 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 1.4rem;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            border-bottom: 2px solid rgba(37, 99, 235, 0.04);
+            padding-bottom: 0.8rem;
+        }
+
+        .about-card h3 i {
+            color: var(--primary);
+        }
+
+        .about-card ul {
+            list-style: none;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.4rem 1.2rem;
+        }
+
+        .about-card li {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 0.4rem 0;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+
+        .about-card li:hover {
+            color: var(--text-primary);
+        }
+
+        .about-card li i {
+            width: 2rem;
+            height: 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(37, 99, 235, 0.04);
+            color: var(--primary);
+            border-radius: 40px;
+            font-size: 0.8rem;
+            flex-shrink: 0;
+        }
+
+        .about-card .info-row {
+            margin-top: 1.4rem;
+            padding-top: 1.2rem;
+            border-top: 2px solid rgba(255, 255, 255, 0.02);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem 1.5rem;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .about-card .info-row i {
+            color: var(--primary);
+            margin-right: 0.3rem;
+        }
+
+        /* ============================================================
+           SKILLS / EXPERTISE SECTION
+           ============================================================ */
+        .expertise {
+            background: var(--bg-dark);
+        }
+
+        .expertise-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        .expertise-card {
+            background: var(--bg-card);
+            border: 1px solid rgba(37, 99, 235, 0.04);
+            border-radius: var(--radius);
+            padding: 2rem 1.8rem;
+            transition: var(--transition);
+            text-align: center;
+        }
+
+        .expertise-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(37, 99, 235, 0.1);
+            box-shadow: var(--shadow-card);
+        }
+
+        .expertise-card .icon {
+            width: 4rem;
+            height: 4rem;
+            background: rgba(37, 99, 235, 0.06);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.2rem;
+            font-size: 1.8rem;
+            color: var(--primary);
+            transition: var(--transition);
+        }
+
+        .expertise-card:hover .icon {
+            background: rgba(37, 99, 235, 0.12);
+            transform: scale(1.05);
+        }
+
+        .expertise-card h4 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 0.6rem;
+        }
+
+        .expertise-card p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        /* ============================================================
+           RESUME / CV SECTION
+           ============================================================ */
+        .resume {
+            background: var(--bg-card);
+            border-top: 1px solid rgba(37, 99, 235, 0.04);
+            border-bottom: 1px solid rgba(37, 99, 235, 0.04);
+        }
+
+        .resume-wrapper {
+            background: var(--bg-dark);
+            border: 1px solid rgba(37, 99, 235, 0.04);
+            border-radius: var(--radius);
+            padding: 3rem;
+            transition: var(--transition);
+        }
+
+        .resume-wrapper:hover {
+            border-color: rgba(37, 99, 235, 0.06);
+        }
+
+        .resume-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 2px solid rgba(37, 99, 235, 0.04);
+        }
+
+        .resume-header .name-title h3 {
+            font-size: 1.8rem;
+            font-weight: 800;
+        }
+
+        .resume-header .name-title .sub {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .resume-header .name-title .sub i {
+            color: var(--primary);
+            font-size: 0.7rem;
+        }
+
+        .resume-header .badge {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            padding: 0.3rem 1.6rem;
+            border-radius: 40px;
+            font-weight: 700;
+            font-size: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            white-space: nowrap;
+        }
+
+        .resume-grid {
+            display: grid;
+            grid-template-columns: 260px 1fr;
+            gap: 2.5rem;
+        }
+
+        /* Resume Left Sidebar */
+        .resume-sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .resume-sidebar .block {
+            background: rgba(255, 255, 255, 0.01);
+            border: 1px solid rgba(37, 99, 235, 0.03);
+            border-radius: var(--radius-sm);
+            padding: 1.2rem 1.4rem;
+        }
+
+        .resume-sidebar .block h4 {
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--text-muted);
+            margin-bottom: 0.6rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .resume-sidebar .block h4 i {
+            color: var(--primary);
+        }
+
+        .resume-sidebar .block p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 0.15rem 0;
+        }
+
+        .resume-sidebar .block p i {
+            color: var(--primary);
+            width: 1.2rem;
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+
+        .status-dot {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #22c55e;
+            margin-right: 0.4rem;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.3; }
+        }
+
+        /* Resume Main Content */
+        .resume-main {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+        }
+
+        .resume-section-label {
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--text-muted);
+            font-weight: 600;
+            margin-bottom: 1rem;
+            padding-bottom: 0.3rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.02);
+        }
+
+        .resume-item {
+            display: grid;
+            grid-template-columns: 120px 1fr;
+            gap: 1.5rem;
+            padding: 1.2rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.02);
+            transition: var(--transition);
+        }
+
+        .resume-item:last-of-type {
+            border-bottom: none;
+        }
+
+        .resume-item:hover {
+            background: rgba(37, 99, 235, 0.01);
+            margin: 0 -0.8rem;
+            padding-left: 0.8rem;
+            padding-right: 0.8rem;
+            border-radius: var(--radius-sm);
+        }
+
+        .resume-date {
+            font-weight: 600;
+            color: var(--primary);
+            font-size: 0.85rem;
+            background: rgba(37, 99, 235, 0.04);
+            padding: 0.1rem 1rem;
+            border-radius: 40px;
+            height: fit-content;
+            width: fit-content;
+            border: 1px solid rgba(37, 99, 235, 0.04);
+        }
+
+        .resume-content .title-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.4rem 1rem;
+        }
+
+        .resume-content .title-row h4 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .resume-content .title-row .org {
+            font-weight: 500;
+            color: var(--primary-light);
+            background: rgba(37, 99, 235, 0.04);
+            padding: 0.05rem 1rem;
+            border-radius: 40px;
+            font-size: 0.8rem;
+        }
+
+        .resume-content .location {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            gap: 0.3rem;
+            margin-top: 0.1rem;
+        }
+
+        .resume-content .location i {
+            color: var(--primary);
+            font-size: 0.7rem;
+        }
+
+        .resume-content ul {
+            margin-top: 0.4rem;
+            list-style: none;
+        }
+
+        .resume-content ul li {
+            color: var(--text-secondary);
+            font-size: 0.92rem;
+            padding: 0.1rem 0;
+            display: flex;
+            align-items: baseline;
+            gap: 0.6rem;
+        }
+
+        .resume-content ul li::before {
+            content: '▹';
+            color: var(--primary);
+            font-size: 0.8rem;
+            opacity: 0.5;
+        }
+
+        /* Education Grid in Resume */
+        .resume-education {
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 2px solid rgba(37, 99, 235, 0.04);
+        }
+
+        .edu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+
+        .edu-item {
+            background: rgba(255, 255, 255, 0.01);
+            padding: 0.8rem 1.2rem;
+            border-radius: var(--radius-sm);
+            border-left: 3px solid rgba(37, 99, 235, 0.2);
+            transition: var(--transition);
+        }
+
+        .edu-item:hover {
+            background: rgba(37, 99, 235, 0.02);
+            border-left-color: var(--primary);
+        }
+
+        .edu-item .degree {
+            font-weight: 700;
+            color: var(--text-primary);
+            font-size: 0.95rem;
+        }
+
+        .edu-item .school {
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+        }
+
+        .edu-item .year {
+            color: var(--primary);
+            font-size: 0.75rem;
+            font-weight: 600;
+            opacity: 0.7;
+        }
+
+        /* Skills in Resume */
+        .resume-skills {
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 2px solid rgba(37, 99, 235, 0.04);
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.6rem 2rem;
+        }
+
+        .skill-item {
+            display: grid;
+            grid-template-columns: 130px 1fr 40px;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 0.2rem 0;
+        }
+
+        .skill-item .name {
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--text-secondary);
+        }
+
+        .skill-item .bar {
+            height: 5px;
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .skill-item .bar .fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--primary), var(--primary-light));
+            border-radius: 10px;
+            transition: width 1s ease;
+        }
+
+        .skill-item .percent {
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: var(--primary-light);
+            text-align: right;
+        }
+
+        /* Referees */
+        .resume-referees {
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 2px solid rgba(37, 99, 235, 0.04);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .referee-card {
+            background: rgba(37, 99, 235, 0.02);
+            border: 1px solid rgba(37, 99, 235, 0.03);
+            border-radius: var(--radius-sm);
+            padding: 1rem 1.4rem;
+            border-left: 3px solid var(--primary);
+            transition: var(--transition);
+        }
+
+        .referee-card:hover {
+            background: rgba(37, 99, 235, 0.03);
+        }
+
+        .referee-card .name {
+            font-weight: 700;
+            color: var(--text-primary);
+            font-size: 0.95rem;
+        }
+
+        .referee-card .title {
+            color: var(--primary-light);
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .referee-card .contact {
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            margin-top: 0.2rem;
+            line-height: 1.6;
+        }
+
+        .referee-card .contact i {
+            color: var(--primary);
+            width: 1rem;
+            margin-right: 0.2rem;
+        }
+
+        /* ============================================================
+           CONTACT SECTION
+           ============================================================ */
+        .contact {
+            background: var(--bg-dark);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3.5rem;
+        }
+
+        .contact-info h3 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 1.4rem;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            border-bottom: 2px solid rgba(37, 99, 235, 0.04);
+            padding-bottom: 0.8rem;
+        }
+
+        .contact-info h3 i {
+            color: var(--primary);
+        }
+
+        .contact-info .detail {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 0.6rem 0;
+            color: var(--text-secondary);
+        }
+
+        .contact-info .detail i {
+            width: 2.4rem;
+            height: 2.4rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(37, 99, 235, 0.04);
+            color: var(--primary);
+            border-radius: 40px;
+            font-size: 0.9rem;
+            flex-shrink: 0;
+        }
+
+        .contact-social {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-top: 1.8rem;
+        }
+
+        .contact-social a {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.4rem 1.2rem;
+            border-radius: 40px;
+            background: rgba(255, 255, 255, 0.01);
+            border: 1px solid rgba(37, 99, 235, 0.04);
+            color: var(--text-secondary);
+            font-weight: 500;
+            font-size: 0.85rem;
+            transition: var(--transition);
+        }
+
+        .contact-social a i {
+            color: var(--primary);
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .contact-social a:hover {
+            transform: translateY(-3px);
+            border-color: var(--primary);
+            color: var(--text-primary);
+            background: rgba(37, 99, 235, 0.02);
+        }
+
+        .contact-social a:hover i {
+            color: var(--primary-light);
+        }
+
+        .contact-social a.linkedin:hover i { color: #0a66c2; }
+        .contact-social a.twitter:hover i { color: #1da1f2; }
+        .contact-social a.github:hover i { color: #f0f0f0; }
+
+        .availability {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            margin-top: 1.8rem;
+            padding: 0.3rem 1.4rem;
+            background: rgba(37, 99, 235, 0.04);
+            border: 1px solid rgba(37, 99, 235, 0.06);
+            border-radius: 40px;
+            font-size: 0.85rem;
+            color: var(--primary-light);
+        }
+
+        .availability i {
+            color: var(--primary);
+        }
+
+        /* Contact Form */
+        .contact-form {
+            background: var(--bg-card);
+            border: 1px solid rgba(37, 99, 235, 0.04);
+            border-radius: var(--radius);
+            padding: 2.4rem;
+        }
+
+        .contact-form label {
+            font-weight: 500;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            display: block;
+            margin: 0.8rem 0 0.2rem;
+        }
+
+        .contact-form label i {
+            color: var(--primary);
+            margin-right: 0.3rem;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 0.7rem 1.2rem;
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            border-radius: 40px;
+            background: rgba(255, 255, 255, 0.01);
+            color: var(--text-primary);
+            font-family: inherit;
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.04);
+            outline: none;
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .contact-form input::placeholder,
+        .contact-form textarea::placeholder {
+            color: var(--text-muted);
+            opacity: 0.3;
+        }
+
+        .contact-form button {
+            margin-top: 1.2rem;
+            width: 100%;
+            padding: 0.8rem;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            border: none;
+            border-radius: 40px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.8rem;
+        }
+
+        .contact-form button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(37, 99, 235, 0.2);
+            background: linear-gradient(135deg, var(--primary-light), var(--primary));
+        }
+
+        .form-note {
+            margin-top: 0.5rem;
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            opacity: 0.4;
+            text-align: center;
+        }
+
+        /* ============================================================
+           FOOTER
+           ============================================================ */
+        .footer {
+            text-align: center;
+            padding: 2.5rem 1.5rem;
+            background: var(--bg-dark);
+            border-top: 1px solid rgba(37, 99, 235, 0.03);
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        .footer .heart {
+            color: #ef4444;
+        }
+
+        .footer .highlight {
+            color: var(--primary);
+        }
+
+        /* ============================================================
+           RESPONSIVE - IMPROVED FOR PHOTO
+           ============================================================ */
+        @media (max-width: 1024px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 2rem;
+            }
+
+            .hero-content .bio {
+                margin: 1rem auto;
+                max-width: 100%;
+            }
+
+            .hero-actions {
+                justify-content: center;
+            }
+
+            .hero-stats {
+                justify-content: center;
+            }
+
+            .hero-stats .stat {
+                text-align: center;
+            }
+
+            .hero-photo-wrapper {
+                width: 280px;
+                height: 280px;
+                margin: 0 auto;
+            }
+
+            .floating-badge {
+                display: none;
+            }
+
+            .expertise-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .resume-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .resume-sidebar {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 1rem;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .resume-referees {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 1.2rem;
+            }
+
+            .section-padding {
+                padding: 4rem 0;
+            }
+
+            .section-header h2 {
+                font-size: 2.2rem;
+            }
+
+            /* Navigation */
+            .menu-toggle {
+                display: flex;
+            }
+
+            .nav-links {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                flex-direction: column;
+                background: rgba(10, 14, 26, 0.98);
+                backdrop-filter: blur(20px);
+                padding: 1.5rem 2rem;
+                gap: 0.5rem;
+                border-bottom: 1px solid rgba(37, 99, 235, 0.04);
+                display: none;
+            }
+
+            .nav-links.open {
+                display: flex;
+            }
+
+            .nav-links a {
+                padding: 0.6rem 0;
+                width: 100%;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.02);
+            }
+
+            .nav-cta {
+                display: inline-flex;
+            }
+
+            .hero-content h1 {
+                font-size: 2.8rem;
+            }
+
+            .hero-photo-wrapper {
+                width: 220px;
+                height: 220px;
+                margin: 0 auto;
+            }
+
+            .hero-stats {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 1rem;
+            }
+
+            .hero-stats .stat .number {
+                font-size: 1.4rem;
+            }
+
+            .expertise-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .resume-wrapper {
+                padding: 1.5rem;
+            }
+
+            .resume-header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .resume-header .name-title .sub {
+                justify-content: center;
+            }
+
+            .resume-item {
+                grid-template-columns: 1fr;
+                gap: 0.3rem;
+            }
+
+            .resume-date {
+                width: fit-content;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .skill-item {
+                grid-template-columns: 120px 1fr 36px;
+            }
+
+            .resume-sidebar {
+                grid-template-columns: 1fr;
+            }
+
+            .resume-referees {
+                grid-template-columns: 1fr;
+            }
+
+            .about-card ul {
+                grid-template-columns: 1fr;
+            }
+
+            .edu-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-form {
+                padding: 1.5rem;
+            }
+
+            .contact-social {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-content h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero-content .title-role {
+                font-size: 1rem;
+                justify-content: center;
+            }
+
+            .hero-photo-wrapper {
+                width: 180px;
+                height: 180px;
+                margin: 0 auto;
+            }
+
+            .hero-stats {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .section-header h2 {
+                font-size: 1.8rem;
+            }
+
+            .btn {
+                padding: 0.6rem 1.6rem;
+                font-size: 0.85rem;
+            }
+
+            .resume-header .name-title h3 {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ============================================================
+    NAVIGATION
+    ============================================================ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-brand">Joseph<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#about"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="#expertise"><i class="fas fa-code"></i> Expertise</a></li>
+                <li><a href="#resume"><i class="fas fa-file-alt"></i> Resume</a></li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+                <li><a href="file:///C:/Users/USER/Desktop/personal%20Website/Joseph%20Louuba%20CV.pdf" download="Joseph_Louuba_CV.pdf" class="btn btn-outline" id="downloadCvBtn"><i class="fas fa-file-pdf"></i> Download CV</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ============================================================
+    HERO WITH PHOTO - IMPROVED
+    ============================================================ -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="badge">
+                        <i class="fas fa-code"></i> Open to Opportunities
+                    </div>
+
+                    <h1>
+                        Hi, I'm <br />
+                        <span class="highlight">Joseph Louuba</span>
+                    </h1>
+
+                    <div class="title-role">
+                        <span><i class="fas fa-database" style="color: var(--primary);"></i> Data Scientist</span>
+                        <span class="dot">·</span>
+                        <span><i class="fas fa-laptop" style="color: var(--primary);"></i> IT Technician</span>
+                        <span class="tag"><i class="fas fa-certificate"></i> 5+ Years</span>
+                    </div>
+
+                    <p class="bio">
+                        <i class="fas fa-quote-left"></i>
+                        Bridging data insights and IT infrastructure — delivering scalable solutions that drive impact in organizations and communities.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Let's Connect</a>
+                        <a href="file:///C:/Users/USER/Desktop/personal%20Website/Joseph%20Louuba%20CV.pdf" download="Joseph_Louuba_CV.pdf" class="btn btn-outline" id="downloadCvBtn"><i class="fas fa-file-pdf"></i> Download CV</a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="number">5+</span>
+                            <span class="label">Years Experience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number">10+</span>
+                            <span class="label">Projects Completed</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number">100%</span>
+                            <span class="label">Client Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-photo-wrapper">
+                        <!-- PHOTO: Location: C:\Users\USER\Desktop\personal Website\Louuba.png -->
+                        <img src="Louuba.png" alt="Joseph Louuba - Data Scientist & IT Professional" class="hero-photo" />
+
+                        <div class="floating-badge" style="top: 5%; right: -15%;">
+                            <i class="fas fa-chart-bar"></i> Data Analytics
+                        </div>
+                        <div class="floating-badge" style="bottom: 10%; left: -15%;">
+                            <i class="fas fa-server"></i> IT Infrastructure
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    ABOUT
+    ============================================================ -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="section-header">
+                <div class="label"><i class="fas fa-user"></i> About Me</div>
+                <h2>Who <span class="highlight">I Am</span></h2>
+                <div class="blue-line"></div>
+                <p>IT professional with a passion for data science, technology, and community development.</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <p><i class="fas fa-graduation-cap"></i> IT graduate from <strong>Kumi University</strong> (Uganda) — Bachelor's in Information Technology.</p>
+                    <p><i class="fas fa-graduation-cap"></i> Data Science and Digital Transformation from <strong>100 Million Learners Global Initiative (Thunderbird University)</strong> (UK) — Professional Certificate Course.</p>
+                    <p><i class="fas fa-graduation-cap"></i> Data Science in Excel from <strong>ArcByte Insitute of Science</strong> (Nigeria) — Professional Certificate Course.</p>
+                    <p><i class="fas fa-briefcase"></i> Currently serving as <strong>Administrative Assistant &amp; Data Entry Clerk</strong>, managing student databases and generating analytical reports.</p>
+                    <p><i class="fas fa-robot"></i> Trained in robotics with <strong>Fundi Bots</strong> — experienced in child-centered education approaches.</p>
+                    <p><i class="fas fa-globe"></i> Multilingual: <strong>English</strong> · <strong>Arabic</strong> · <strong>Kakwa</strong></p>
+                </div>
+
+                <div class="about-card">
+                    <h3><i class="fas fa-bolt"></i> Core Competencies</h3>
+                    <ul>
+                        <li><i class="fas fa-chart-bar"></i> Data Analysis</li>
+                        <li><i class="fas fa-desktop"></i> Computer Maintenance</li>
+                        <li><i class="fas fa-network-wired"></i> Networking</li>
+                        <li><i class="fas fa-code"></i> Web Design</li>
+                        <li><i class="fas fa-users"></i> Team Building</li>
+                        <li><i class="fas fa-database"></i> Database Management</li>
+                    </ul>
+                    <div class="info-row">
+                        <span><i class="fas fa-map-pin"></i> Bidibidi camp, Yumbe, Uganda</span>
+                        <span><i class="fas fa-language"></i> English · Arabic · Kakwa</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    EXPERTISE / SKILLS HIGHLIGHT
+    ============================================================ -->
+    <section class="expertise section-padding" id="expertise">
+        <div class="container">
+            <div class="section-header">
+                <div class="label"><i class="fas fa-code"></i> Expertise</div>
+                <h2>What I <span class="highlight">Do Best</span></h2>
+                <div class="blue-line"></div>
+                <p>Core areas of technical expertise and professional focus.</p>
+            </div>
+
+            <div class="expertise-grid">
+                <div class="expertise-card">
+                    <div class="icon"><i class="fas fa-chart-line"></i></div>
+                    <h4>Data Science &amp; Analytics</h4>
+                    <p>Extracting insights from data using Excel, Power BI, SPSS, and SQL to drive informed decision-making.</p>
+                </div>
+
+                <div class="expertise-card">
+                    <div class="icon"><i class="fas fa-server"></i></div>
+                    <h4>IT Infrastructure</h4>
+                    <p>Computer maintenance, networking, troubleshooting, and system administration to ensure reliable operations.</p>
+                </div>
+
+                <div class="expertise-card">
+                    <div class="icon"><i class="fas fa-laptop-code"></i></div>
+                    <h4>Web Development</h4>
+                    <p>Building responsive, professional websites using HTML, CSS, and JavaScript with modern design principles.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    RESUME / CV
+    ============================================================ -->
+    <section class="resume section-padding" id="resume">
+        <div class="container">
+            <div class="section-header">
+                <div class="label"><i class="fas fa-file-alt"></i> Resume</div>
+                <h2>My <span class="highlight">Experience</span></h2>
+                <div class="blue-line"></div>
+                <p>A comprehensive overview of my professional journey, skills, and qualifications.</p>
+            </div>
+
+            <div class="resume-wrapper">
+                <!-- Resume Header -->
+                <div class="resume-header">
+                    <div class="name-title">
+                        <h3>Joseph Louuba</h3>
+                        <div class="sub">
+                            <span><i class="fas fa-briefcase"></i> IT Specialist · Data Analyst</span>
+                            <span><i class="fas fa-map-pin"></i> Yumbe, Uganda</span>
+                            <span><i class="fas fa-envelope"></i> Josephlouuba19@gmail.com</span>
+                        </div>
+                    </div>
+                    <span class="badge"><i class="fas fa-check-circle"></i> Professional</span>
+                </div>
+
+                <!-- Resume Grid -->
+                <div class="resume-grid">
+                    <!-- Sidebar -->
+                    <div class="resume-sidebar">
+                        <div class="block">
+                            <h4><i class="fas fa-clock"></i> Availability</h4>
+                            <p><span class="status-dot"></span> Open to opportunities</p>
+                            <p><i class="fas fa-calendar-alt"></i> Immediate start</p>
+                        </div>
+
+                        <div class="block">
+                            <h4><i class="fas fa-award"></i> Certifications</h4>
+                            <p><i class="fas fa-certificate"></i> Robotics Training – Fundi Bots</p>
+                            <p><i class="fas fa-certificate"></i> Computer Maintenance &amp; Repair</p>
+                            <p><i class="fas fa-certificate"></i> Data Analysis (Excel, SPSS)</p>
+                        </div>
+
+                        <div class="block">
+                            <h4><i class="fas fa-language"></i> Languages</h4>
+                            <p><i class="fas fa-check-circle" style="color: #22c55e;"></i> English (Fluent)</p>
+                            <p><i class="fas fa-check-circle" style="color: #22c55e;"></i> Arabic (Fluent)</p>
+                            <p><i class="fas fa-check-circle" style="color: #22c55e;"></i> Kakwa (Native)</p>
+                        </div>
+                    </div>
+
+                    <!-- Main Content -->
+                    <div class="resume-main">
+                        <div class="resume-section-label"><i class="fas fa-briefcase"></i> Professional Experience</div>
+
+                        <!-- Experience 1 -->
+                        <div class="resume-item">
+                            <div class="resume-date">2021 – Today</div>
+                            <div class="resume-content">
+                                <div class="title-row">
+                                    <h4>Administrative Assistant / Data Entry</h4>
+                                    <span class="org">Academic Registrar's Office</span>
+                                </div>
+                                <div class="location"><i class="fas fa-map-pin"></i> Kumi University, Uganda</div>
+                                <ul>
+                                    <li>Update and verify student information in database.</li>
+                                    <li>Organize and manage data in spreadsheets for easy access.</li>
+                                    <li>Perform data analysis and generate updated reports.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Experience 2 -->
+                        <div class="resume-item">
+                            <div class="resume-date">2018 – 2022</div>
+                            <div class="resume-content">
+                                <div class="title-row">
+                                    <h4>Computer Laboratory Attendant</h4>
+                                    <span class="org">Kumi University</span>
+                                </div>
+                                <div class="location"><i class="fas fa-map-pin"></i> Kumi, Uganda</div>
+                                <ul>
+                                    <li>Maintain and repair computers; troubleshoot network breakdowns.</li>
+                                    <li>Conduct basic computer training for students.</li>
+                                    <li>Ensure lab cleanliness and equipment safety.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Experience 3 -->
+                        <div class="resume-item">
+                            <div class="resume-date">06/2019 – 08/2019</div>
+                            <div class="resume-content">
+                                <div class="title-row">
+                                    <h4>Intern – Robotics &amp; Education</h4>
+                                    <span class="org">Fundi Bots</span>
+                                </div>
+                                <div class="location"><i class="fas fa-map-pin"></i> Uganda</div>
+                                <ul>
+                                    <li>Trained in robotic science and professional workplace practices.</li>
+                                    <li>Applied child-centered approaches in education.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Experience 4 -->
+                        <div class="resume-item">
+                            <div class="resume-date">06/2018 – 08/2018</div>
+                            <div class="resume-content">
+                                <div class="title-row">
+                                    <h4>Intern – IT Support</h4>
+                                    <span class="org">5Star Computer Centre</span>
+                                </div>
+                                <div class="location"><i class="fas fa-map-pin"></i> Uganda</div>
+                                <ul>
+                                    <li>Set up, troubleshoot and maintain local area networks.</li>
+                                    <li>Repair computers and design certificates, receipts &amp; brochures.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Education -->
+                        <div class="resume-education">
+                            <div class="resume-section-label"><i class="fas fa-graduation-cap"></i> Education</div>
+                            <div class="edu-grid">
+                                <div class="edu-item">
+                                    <div class="degree">Bachelor of Information Technology</div>
+                                    <div class="school">Kumi University</div>
+                                    <div class="year">2022</div>
+                                </div>
+                                <div class="edu-item">
+                                    <div class="degree">Diploma in Information Technology</div>
+                                    <div class="school">Kumi University</div>
+                                    <div class="year">2020</div>
+                                </div>
+                                <div class="edu-item">
+                                    <div class="degree">Certificate in Information Technology</div>
+                                    <div class="school">Kumi University</div>
+                                    <div class="year">2018</div>
+                                </div>
+                                <div class="edu-item">
+                                    <div class="degree">Uganda Certificate of Education (UCE)</div>
+                                    <div class="school">Yei Public Secondary School</div>
+                                    <div class="year">2015</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Skills -->
+                        <div class="resume-skills">
+                            <div class="resume-section-label"><i class="fas fa-chart-simple"></i> Core Skills</div>
+                            <div class="skills-grid">
+                                <div class="skill-item">
+                                    <span class="name">Data Analysis</span>
+                                    <div class="bar"><div class="fill" style="width:90%"></div></div>
+                                    <span class="percent">90%</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="name">Computer Maintenance</span>
+                                    <div class="bar"><div class="fill" style="width:80%"></div></div>
+                                    <span class="percent">80%</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="name">Networking</span>
+                                    <div class="bar"><div class="fill" style="width:64%"></div></div>
+                                    <span class="percent">64%</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="name">Web Design</span>
+                                    <div class="bar"><div class="fill" style="width:71%"></div></div>
+                                    <span class="percent">71%</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="name">Team Building</span>
+                                    <div class="bar"><div class="fill" style="width:86%"></div></div>
+                                    <span class="percent">86%</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="name">Database Management</span>
+                                    <div class="bar"><div class="fill" style="width:75%"></div></div>
+                                    <span class="percent">75%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Referees -->
+                <div class="resume-referees">
+                    <div class="referee-card">
+                        <div class="name">Mr. Elubu Joseph</div>
+                        <div class="title">Head of Department, IT</div>
+                        <div class="contact">
+                            <i class="fas fa-phone"></i> +256 773 086 497<br />
+                            <i class="fas fa-envelope"></i> josebulinda@gmail.com
+                        </div>
+                    </div>
+                    <div class="referee-card">
+                        <div class="name">Dr. Adengu David Emmanuel</div>
+                        <div class="title">Academic Registrar</div>
+                        <div class="contact">
+                            <i class="fas fa-phone"></i> +256 782 632 739<br />
+                            <i class="fas fa-envelope"></i> adengudavid@gmail.com
+                        </div>
+                    </div>
+                    <div class="referee-card">
+                        <div class="name">Dr. Adengu David Emmanuel</div>
+                        <div class="title">Academic Registrar</div>
+                        <div class="contact">
+                            <i class="fas fa-phone"></i> +256 782 632 739<br />
+                            <i class="fas fa-envelope"></i> adengudavid@gmail.com
+                        </div>
+                    </div>
+                    <div class="referee-card">
+                        <div class="name">Dr. Adengu David Emmanuel</div>
+                        <div class="title">Academic Registrar</div>
+                        <div class="contact">
+                            <i class="fas fa-phone"></i> +256 782 632 739<br />
+                            <i class="fas fa-envelope"></i> adengudavid@gmail.com
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    CONTACT
+    ============================================================ -->
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <div class="label"><i class="fas fa-envelope"></i> Contact</div>
+                <h2>Let's <span class="highlight">Connect</span></h2>
+                <div class="blue-line"></div>
+                <p>Have a project in mind? Let's work together to create something amazing.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3><i class="fas fa-address-card"></i> Get in Touch</h3>
+
+                    <div class="detail">
+                        <i class="fas fa-envelope"></i>
+                        <span>Josephlouuba19@gmail.com</span>
+                    </div>
+                    <div class="detail">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+256 775 876 997</span>
+                    </div>
+                    <div class="detail">
+                        <i class="fas fa-map-pin"></i>
+                        <span>Bidibidi camp, Yumbe, Uganda</span>
+                    </div>
+                    <div class="detail">
+                        <i class="fas fa-language"></i>
+                        <span>English · Arabic · Kakwa</span>
+                    </div>
+
+                    <div class="contact-social">
+                        <a href="#" class="linkedin"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+                        <a href="#" class="twitter"><i class="fab fa-x-twitter"></i> X</a>
+                        <a href="#" class="github"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="#" class="facebook"><i class="fab fa-facebook-f"></i> Facebook</a>
+                        <a href="#" class="instagram"><i class="fab fa-instagram"></i> Instagram</a>
+                        <a href="#" class="youtube"><i class="fab fa-youtube"></i> YouTube</a>
+                    </div>
+
+                    <div class="availability">
+                        <i class="fas fa-clock"></i> Available for collaborations
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <label for="name"><i class="far fa-user"></i> Full Name</label>
+                        <input type="text" id="name" placeholder="Your name" required />
+
+                        <label for="email"><i class="far fa-envelope"></i> Email Address</label>
+                        <input type="email" id="email" placeholder="you@example.com" required />
+
+                        <label for="subject"><i class="far fa-comment"></i> Subject</label>
+                        <input type="text" id="subject" placeholder="Collaboration / opportunity" />
+
+                        <label for="message"><i class="far fa-pen-to-square"></i> Message</label>
+                        <textarea id="message" rows="4" placeholder="Tell me about your project…" required></textarea>
+
+                        <button type="submit"><i class="fas fa-paper-plane"></i> Send Message</button>
+                        <p class="form-note"><i class="fas fa-lock"></i> Your data is safe &amp; encrypted.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    FOOTER
+    ============================================================ -->
+    <footer class="footer">
+        <p>© 2026 <span class="highlight">Joseph Louuba</span> · built with <i class="heart">♥</i> in Uganda</p>
+        <p style="margin-top: 0.3rem; font-size: 0.75rem; opacity: 0.5;">
+            <i class="fas fa-code"></i> Data Science · IT Infrastructure · Community Impact
+        </p>
+    </footer>
+
+    <!-- ============================================================
+    JAVASCRIPT
+    ============================================================ -->
+    <script>
+        (function() {
+            'use strict';
+
+            // ---- Mobile Menu Toggle ----
+            const menuToggle = document.getElementById('menuToggle');
+            const navLinks = document.getElementById('navLinks');
+
+            if (menuToggle && navLinks) {
+                menuToggle.addEventListener('click', function() {
+                    this.classList.toggle('open');
+                    navLinks.classList.toggle('open');
+                });
+
+                navLinks.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', function() {
+                        menuToggle.classList.remove('open');
+                        navLinks.classList.remove('open');
+                    });
+                });
+            }
+
+            // ---- Active Nav Link on Scroll ----
+            const links = document.querySelectorAll('.nav-links a:not(.nav-cta)');
+            const sections = document.querySelectorAll('section[id]');
+
+            function setActive() {
+                let current = '';
+                const scrollPos = window.scrollY + 120;
+
+                sections.forEach(s => {
+                    const top = s.offsetTop;
+                    const height = s.offsetHeight;
+                    if (scrollPos >= top && scrollPos < top + height) {
+                        current = s.id;
+                    }
+                });
+
+                links.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === '#' + current) {
+                        link.classList.add('active');
+                    }
+                });
+            }
+
+            window.addEventListener('scroll', setActive);
+            window.addEventListener('load', setActive);
+
+            // ---- Navbar Shadow on Scroll ----
+            const navbar = document.getElementById('navbar');
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 50) {
+                    navbar.style.boxShadow = '0 4px 30px rgba(0,0,0,0.4)';
+                } else {
+                    navbar.style.boxShadow = 'none';
+                }
+            });
+
+            // ---- Contact Form ----
+            const form = document.getElementById('contactForm');
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const name = document.getElementById('name').value || 'there';
+                    alert('✅ Thank you, ' + name + '! Joseph will get back to you within 24 hours.');
+                    form.reset();
+                });
+            }
+
+            // ---- CV Download Button ----
+            const downloadBtn = document.getElementById('downloadCvBtn');
+            if (downloadBtn) {
+                downloadBtn.addEventListener('click', function(e) {
+                    console.log('✅ CV download initiated');
+                });
+            }
+
+            // ---- Animate Skill Bars on Scroll ----
+            const skillBars = document.querySelectorAll('.skill-item .fill');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const bar = entry.target;
+                        const width = bar.style.width;
+                        bar.style.width = '0%';
+                        setTimeout(() => {
+                            bar.style.width = width;
+                        }, 100);
+                    }
+                });
+            }, { threshold: 0.3 });
+
+            skillBars.forEach(bar => observer.observe(bar));
+
+        })();
+    </script>
+</body>
+</html>
